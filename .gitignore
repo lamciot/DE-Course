@@ -1,0 +1,10 @@
+*.zip
+bk/
+
+.env
+logs/
+*.pyc
+__pycache__/
+.venv/
+data/raw/
+data/reject/
