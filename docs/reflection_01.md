@@ -27,3 +27,6 @@ customer có N orders.
 
 vs tạo lại)?
 
+* Sử dụng SQL Script để sửa lại
+* cascade sẽ biến để liên kết các cột giữa các table
+
