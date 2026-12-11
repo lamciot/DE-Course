@@ -1,4 +1,5 @@
 1. Khó khăn khi cài Docker/DBeaver và cách bạn xử lý?
+<<<<<<< HEAD
 * Cài đặt Docker thành công, nhưng Dbeaver không kết nối với Docker
 * Lí do: máy đang cài phiên bản postgres 17,12, port xung đột
 * Giải quyết: đổi port sang 5434 nối với cổng 5432 trong docker, kết nối thành công
@@ -30,3 +31,8 @@ vs tạo lại)?
 * Sử dụng SQL Script để sửa lại
 * cascade sẽ biến để liên kết các cột giữa các table
 
+=======
+- Cài đặt Docker thành công, nhưng Dbeaver không kết nối với Docker
+- Lí do: máy đang cài phiên bản postgres 17,12, port xung đột
+- Giải quyết: đổi port sang 5434 nối với cổng 5432 trong docker, kết nối thành công
+>>>>>>> 8abea2d0a58b675dbbf5fe1f6a8258f63462e074

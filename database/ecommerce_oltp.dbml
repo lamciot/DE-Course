@@ -1,0 +1,45 @@
+Table categories {
+  category_id varchar [pk]
+  category_name varchar
+  parent_category_id varchar [ref: > categories.category_id]
+}
+Table customers {
+  customer_id varchar [pk]
+  full_name varchar
+  email varchar [unique]
+  city varchar
+  customer_segment varchar
+  status varchar
+}
+Table products {
+  product_id varchar [pk]
+  category_id varchar [ref: > categories.category_id]
+  product_name varchar
+  unit_price numeric
+  cost_price numeric
+  status varchar
+}
+Table orders {
+  order_id varchar [pk]
+  customer_id varchar [ref: > customers.customer_id]
+  order_date timestamptz
+  status varchar
+  channel varchar
+  order_total numeric
+}
+Table order_items {
+  order_item_id varchar [pk]
+  order_id varchar [ref: > orders.order_id]
+  product_id varchar [ref: > products.product_id]
+  quantity int
+  unit_price numeric
+  discount_amount numeric
+}
+Table payments {
+  payment_id varchar [pk]
+  order_id varchar [ref: > orders.order_id]
+  payment_date timestamptz
+  payment_method varchar
+  payment_status varchar
+  amount numeric
+}
